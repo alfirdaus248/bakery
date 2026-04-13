@@ -1,0 +1,92 @@
+/* Sidebar and Theme Colors */
+.bg-gradient-primary {
+    background-color: #FFE4B5 !important; /* light warm yellow/beige */
+    background-image: none !important;
+}
+
+.bg-primary {
+    background-color: #F4A460 !important; /* light warm yellow/beige */
+    background-image: none !important;
+}
+
+.text-primary {
+    color: #F4A460 !important; /* sandy brown */
+}
+
+.sidebar .nav-item .nav-link.active {
+    background-color: #F4A460 !important;
+    border-left: 4px solid #fff;
+}
+
+.topbar .text-primary {
+    color: #DE9850 !important;
+}
+
+.sidebar-dark .sidebar-brand {
+    color: #fff;
+    background-color: #F4A460 !important;
+}
+
+/* Button: Light Caramel Style */
+.btn-primary {
+    background-color: #F4A460 !important;
+    border-color: #F4A460 !important;
+    color: white;
+}
+
+.btn-primary:hover {
+    background-color: #DE9850 !important;
+    border-color: #DE9850 !important;
+}
+
+.btn-primary:focus, .btn-primary:active {
+    background-color: #C77B3B !important;
+    border-color: #C77B3B !important;
+    box-shadow: 0 0 0 0.25rem rgba(244, 164, 96, 0.5);
+}
+
+/* Fix light text on light background */
+.sidebar .nav-link,
+.sidebar .nav-link span,
+.sidebar .nav-link i {
+    color: #3e3e3e !important; /* dark gray for good contrast */
+}
+
+/* Optional: Make active nav-link even more readable */
+.sidebar .nav-item .nav-link.active {
+    color: white !important;
+    font-weight: bold;
+}
+
+table, th, td {
+    border: 2px solid #CD853F; /* softer brown */
+    border-collapse: collapse;
+}
+
+th, td {
+    padding: 8px 12px;
+    color: #3e3e3e;
+}
+
+/* Strengthen table borders slightly
+.table-bordered th,
+.table-bordered td {
+    border: 2px solid #CD853F !important;
+}
+
+/* Optional: Border around the whole table */
+/* .table-bordered {
+    border: 2px solid #CD853F !important;
+} */
+
+/* Header background more distinct */
+.table thead.thead-light th {
+    background-color: #F4A460 !important; /* sandy light brown */
+    color: white !important;
+    /* border-color: #CD853F !important; */
+}
+
+.table thead th {
+    vertical-align: middle !important;
+    text-align: center;
+}
